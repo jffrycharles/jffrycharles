@@ -1,8 +1,8 @@
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="Atlas.® Full-stack developer and designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/full-stack-web-developer-mobile.svg"><img src="assets/full-stack-web-developer.svg" width="100%" alt="Atlas.® by Jeffry Charles Atlas, full-stack web developer and web designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
 
-# Hi, I'm Jeffry 👋
+# Hi, I'm Jeffry Charles Atlas 👋
 
-I'm a full-stack web developer and designer. For 3+ years I've built clean websites, sharp interfaces and online stores, from the first layout to the server behind them.
+I'm a full-stack web developer and web designer with 3+ years of experience. I build clean WordPress, Shopify and Framer websites, online stores and custom React sites, and handle the SEO that helps people find them.
 
 <a href="https://atlas-manila.framer.website/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-contact-dark.svg"><img src="assets/button-contact-light.svg" height="40" alt="Contact me"></picture></a>
 <a href="https://atlas-manila.framer.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
@@ -18,6 +18,7 @@ const jeffry = {
   alsoA: "Designer",
   experience: "3+ years",
   builds: ["Websites", "Stores"],
+  seo: ["On-page", "Technical"],
 };
 ```
 
@@ -49,6 +50,13 @@ const jeffry = {
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Webflow-ffffff?style=for-the-badge&logo=webflow&logoColor=black"><img src="https://img.shields.io/badge/Webflow-000000?style=for-the-badge&logo=webflow&logoColor=white" alt="Webflow"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HubSpot-ffffff?style=for-the-badge&logo=hubspot&logoColor=black"><img src="https://img.shields.io/badge/HubSpot-000000?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot"></picture>
 
+**SEO and analytics**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Google_Search_Console-ffffff?style=for-the-badge&logo=googlesearchconsole&logoColor=black"><img src="https://img.shields.io/badge/Google_Search_Console-000000?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Google_Analytics-ffffff?style=for-the-badge&logo=googleanalytics&logoColor=black"><img src="https://img.shields.io/badge/Google_Analytics-000000?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Rank_Math-ffffff?style=for-the-badge"><img src="https://img.shields.io/badge/Rank_Math-000000?style=for-the-badge" alt="Rank Math"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SEOPress-ffffff?style=for-the-badge"><img src="https://img.shields.io/badge/SEOPress-000000?style=for-the-badge" alt="SEOPress"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JSON--LD-ffffff?style=for-the-badge&logo=json&logoColor=black"><img src="https://img.shields.io/badge/JSON--LD-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON-LD"></picture>
+
 **Automation**<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GoHighLevel-ffffff?style=for-the-badge"><img src="https://img.shields.io/badge/GoHighLevel-000000?style=for-the-badge" alt="GoHighLevel"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenAI-ffffff?style=for-the-badge"><img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge" alt="OpenAI"></picture>
@@ -61,13 +69,19 @@ const jeffry = {
 
 ## Featured work
 
-<p><a href="https://stuccostucco.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-stucco-mobile.webp" width="100%"><img src="assets/work-stucco.webp" width="50%" align="top" alt="Stucco &amp; Stucco: Venetian and polished plaster. WordPress."></picture></a><a href="https://gentlewalker.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-gentle-walker-mobile.webp" width="100%"><img src="assets/work-gentle-walker.webp" width="50%" align="top" alt="Gentle Walker: everyday dog shoes. Shopify."></picture></a><a href="https://watchthissource.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-watch-this-source-mobile.webp" width="100%"><img src="assets/work-watch-this-source.webp" width="50%" align="top" alt="Watch This Source: luxury watch dealer. WordPress."></picture></a><a href="https://kinwoodcare.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-kinwood-care-mobile.webp" width="100%"><img src="assets/work-kinwood-care.webp" width="50%" align="top" alt="Kinwood Care: specialist residential care. WordPress."></picture></a></p>
+WordPress and Shopify websites I've worked on for clients.
+
+<p><a href="https://stuccostucco.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-stucco-mobile.webp" width="100%"><img src="assets/work-stucco.webp" width="50%" align="top" alt="Stucco &amp; Stucco, a WordPress website for Venetian and polished plaster"></picture></a><a href="https://gentlewalker.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-gentle-walker-mobile.webp" width="100%"><img src="assets/work-gentle-walker.webp" width="50%" align="top" alt="Gentle Walker, a Shopify store for everyday dog shoes"></picture></a><a href="https://watchthissource.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-watch-this-source-mobile.webp" width="100%"><img src="assets/work-watch-this-source.webp" width="50%" align="top" alt="Watch This Source, a WordPress website for a luxury watch dealer"></picture></a><a href="https://kinwoodcare.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-kinwood-care-mobile.webp" width="100%"><img src="assets/work-kinwood-care.webp" width="50%" align="top" alt="Kinwood Care, a WordPress website for specialist residential care"></picture></a></p>
 
 ## What I do
 
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/stack-mobile.svg"><img src="assets/stack.svg" width="100%" alt="Design: page layouts, brand identity, responsive design. Front end: interactive pages, smooth animation, custom features. Back end: forms and APIs, online stores, easy content editing. Launch: hosting setup, search engine setup, updates and backups."></picture></a>
+Web design, front-end and back-end development, online stores and SEO, from the first layout to launch.
+
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/web-design-development-seo-mobile.svg"><img src="assets/web-design-development-seo.svg" width="100%" alt="Design: Page layouts, Brand identity, Responsive design; Front End: Interactive pages, Smooth animation, Custom features; Back End: Forms and APIs, Databases, Easy content editing; E-Commerce: Shopify stores, Product pages, Shipping setup; SEO: Titles and descriptions, Structured data, Google Search Console; Launch: Hosting setup, Bug fixes, Updates and backups"></picture></a>
 
 ## Experience
+
+Web developer and web designer roles since 2023.
 
 <a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-v2-mobile.svg"><img src="assets/experience-v2.svg" width="100%" alt="Dioni, Lead Shopify Developer, Oct 2026 – Present; RAI Media, Web Designer + Developer, Aug 2026 – Present; Scaleware, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
 
@@ -83,4 +97,40 @@ const jeffry = {
 
 ## Let's work together
 
-<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/contact-mobile.svg"><img src="assets/contact.svg" width="100%" alt="Get in touch"></picture></a>
+Need a website, an online store, or SEO for the site you already have? [Tell me about your project](https://atlas-manila.framer.website/contact).
+
+<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/contact-mobile.svg"><img src="assets/contact.svg" width="100%" alt="Contact Jeffry Charles Atlas"></picture></a>
+
+<details>
+<summary>Text version of this page</summary>
+
+**What I do**
+
+- **Design:** Page layouts, brand identity, responsive design
+- **Front End:** Interactive pages, smooth animation, custom features
+- **Back End:** Forms and APIs, databases, easy content editing
+- **E-Commerce:** Shopify stores, product pages, shipping setup
+- **SEO:** Titles and descriptions, structured data, Google Search Console
+- **Launch:** Hosting setup, bug fixes, updates and backups
+
+**Experience**
+
+| Company | Role | Dates |
+| --- | --- | --- |
+| Dioni | Lead Shopify Developer | Oct 2026 – Present |
+| RAI Media | Web Designer + Developer | Aug 2026 – Present |
+| Scaleware | Web Developer | 2023 – 2026 |
+| Lilo Active | Web Designer | May – Jun 2026 |
+| Gentle Walker | Web Designer | Jan – Feb 2026 |
+| Seaversity | Front-End Developer | May – Jul 2025 |
+| SOFI AI | Web Developer | Dec 2024 – Mar 2025 |
+
+**What clients say**
+
+> “Jeff has done a superb job on our website. I want to buy him a drink.”<br>James Czibor, Watch This Source
+
+> “He has a real knack for solving tricky website issues and keeping projects running smoothly.”<br>George Trower, Scaleware
+
+> “He helped us set up the store and launch a site that exceeded our expectations.”<br>Jersie Carte, Gentle Walker
+
+</details>
