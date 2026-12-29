@@ -46,6 +46,12 @@ const jeffry = {
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/WooCommerce-ffffff?style=for-the-badge&logo=woo&logoColor=black"><img src="https://img.shields.io/badge/WooCommerce-000000?style=for-the-badge&logo=woo&logoColor=white" alt="WooCommerce"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Shopify-ffffff?style=for-the-badge&logo=shopify&logoColor=black"><img src="https://img.shields.io/badge/Shopify-000000?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Framer-ffffff?style=for-the-badge&logo=framer&logoColor=black"><img src="https://img.shields.io/badge/Framer-000000?style=for-the-badge&logo=framer&logoColor=white" alt="Framer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Webflow-ffffff?style=for-the-badge&logo=webflow&logoColor=black"><img src="https://img.shields.io/badge/Webflow-000000?style=for-the-badge&logo=webflow&logoColor=white" alt="Webflow"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HubSpot-ffffff?style=for-the-badge&logo=hubspot&logoColor=black"><img src="https://img.shields.io/badge/HubSpot-000000?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot"></picture>
+
+**Automation**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GoHighLevel-ffffff?style=for-the-badge"><img src="https://img.shields.io/badge/GoHighLevel-000000?style=for-the-badge" alt="GoHighLevel"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenAI-ffffff?style=for-the-badge"><img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge" alt="OpenAI"></picture>
 
 **Hosting and tools**<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></picture>
@@ -63,7 +69,7 @@ const jeffry = {
 
 ## Experience
 
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Scaleware, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Dioni, Lead Shopify Developer, Oct 2026 – Present; RAI Media, Web Designer + Developer, Aug 2026 – Present; Scaleware, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
 
 ## What clients say
 
