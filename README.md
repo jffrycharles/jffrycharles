@@ -1,10 +1,13 @@
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="Atlas.® Full-stack developer and designer in Manila. Turning rough ideas into websites that work properly and feel finished."></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="Atlas.® Full-stack developer and designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
 
 # Hi, I'm Jeffry 👋
 
-I'm a full-stack web developer and designer in Manila. For 3+ years I've built clean websites, sharp interfaces and online stores for brands in the UK and the Philippines, from the first layout to the server behind it.
+I'm a full-stack web developer and designer. For 3+ years I've built clean websites, sharp interfaces and online stores for brands in the UK and the Philippines, from the first layout to the server behind it.
 
-**[Portfolio](https://atlas-manila.framer.website)** &nbsp;·&nbsp; **[Work](https://atlas-manila.framer.website/work)** &nbsp;·&nbsp; **[Contact](https://atlas-manila.framer.website/contact)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/atlasstud.io/)**
+<a href="https://atlas-manila.framer.website/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-contact-dark.svg"><img src="assets/button-contact-light.svg" height="40" alt="Contact me"></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
+<a href="https://atlas-manila.framer.website/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-work-dark.svg"><img src="assets/button-work-light.svg" height="40" alt="All work"></picture></a>
+<a href="https://www.instagram.com/atlasstud.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-instagram-dark.svg"><img src="assets/button-instagram-light.svg" height="40" alt="Instagram"></picture></a>
 
 ## About me
 
@@ -12,22 +15,12 @@ I'm a full-stack web developer and designer in Manila. For 3+ years I've built c
 const jeffry = {
   brand: "Atlas.®",
   role: "Full-Stack Developer",
-  craft: "Design + Code",
-  basedIn: "Manila, Philippines",
+  alsoA: "Designer",
   experience: "3+ years",
-  frontEnd: ["React", "Next.js"],
-  backEnd: ["Node.js", "PHP"],
-  stores: ["Shopify", "WooCommerce"],
-  workedWith: [
-    "Scaleware UK", "Lilo Active",
-    "Seaversity", "SOFI AI",
-  ],
+  builds: ["Websites", "Stores"],
+  clientsIn: ["UK", "Philippines"],
 };
 ```
-
-## What I do
-
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/stack-mobile.svg"><img src="assets/stack.svg" width="100%" alt="Design, front end, back end and launch: website layouts, brand identity, React, Next.js, TypeScript, GSAP, Node.js APIs, PHP and MySQL, WordPress, Shopify, Vercel, cPanel, SEO setup, updates and backups"></picture></a>
 
 ## Tech stack
 
@@ -61,9 +54,21 @@ const jeffry = {
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=black"><img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></picture>
 
-## Featured projects
+## Featured work
 
 <p><a href="https://stuccostucco.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-stucco-mobile.webp" width="100%"><img src="assets/work-stucco.webp" width="50%" align="top" alt="Stucco &amp; Stucco: Venetian and polished plaster. WordPress."></picture></a><a href="https://gentlewalker.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-gentle-walker-mobile.webp" width="100%"><img src="assets/work-gentle-walker.webp" width="50%" align="top" alt="Gentle Walker: dog shoes, Philippines. Shopify."></picture></a><a href="https://watchthissource.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-watch-this-source-mobile.webp" width="100%"><img src="assets/work-watch-this-source.webp" width="50%" align="top" alt="Watch This Source: luxury watch dealer. WordPress."></picture></a><a href="https://kinwoodcare.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-kinwood-care-mobile.webp" width="100%"><img src="assets/work-kinwood-care.webp" width="50%" align="top" alt="Kinwood Care: residential care in West Yorkshire. WordPress."></picture></a></p>
+
+## What I do
+
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/stack-mobile.svg"><img src="assets/stack.svg" width="100%" alt="Design: page layouts, brand identity, responsive design. Front end: interactive pages, smooth animation, custom features. Back end: forms and APIs, online stores, easy content editing. Launch: hosting setup, search engine setup, updates and backups."></picture></a>
+
+## Experience
+
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Scaleware UK, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
+
+## What clients say
+
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/feedback-mobile.svg"><img src="assets/feedback.svg" width="100%" alt="James Czibor, Watch This Source: “Jeff has done a superb job on our website. I want to buy him a drink.” George Trower, Scaleware UK: “He has a real knack for solving tricky website issues and keeping projects running smoothly.” Jersie Carte, Gentle Walker: “He helped us set up the store and launch a site that exceeded our expectations.”"></picture></a>
 
 ## GitHub stats
 
