@@ -69,7 +69,7 @@ const jeffry = {
 
 ## Experience
 
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Dioni, Lead Shopify Developer, Oct 2026 – Present; RAI Media, Web Designer + Developer, Aug 2026 – Present; Scaleware, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-v2-mobile.svg"><img src="assets/experience-v2.svg" width="100%" alt="Dioni, Lead Shopify Developer, Oct 2026 – Present; RAI Media, Web Designer + Developer, Aug 2026 – Present; Scaleware, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
 
 ## What clients say
 
