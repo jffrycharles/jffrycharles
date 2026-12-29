@@ -2,7 +2,7 @@
 
 # Hi, I'm Jeffry 👋
 
-I'm a full-stack web developer and designer. For 3+ years I've built clean websites, sharp interfaces and online stores for brands in the UK and the Philippines, from the first layout to the server behind it.
+I'm a full-stack web developer and designer. For 3+ years I've built clean websites, sharp interfaces and online stores, from the first layout to the server behind them.
 
 <a href="https://atlas-manila.framer.website/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-contact-dark.svg"><img src="assets/button-contact-light.svg" height="40" alt="Contact me"></picture></a>
 <a href="https://atlas-manila.framer.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
@@ -18,7 +18,6 @@ const jeffry = {
   alsoA: "Designer",
   experience: "3+ years",
   builds: ["Websites", "Stores"],
-  clientsIn: ["UK", "Philippines"],
 };
 ```
 
@@ -56,7 +55,7 @@ const jeffry = {
 
 ## Featured work
 
-<p><a href="https://stuccostucco.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-stucco-mobile.webp" width="100%"><img src="assets/work-stucco.webp" width="50%" align="top" alt="Stucco &amp; Stucco: Venetian and polished plaster. WordPress."></picture></a><a href="https://gentlewalker.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-gentle-walker-mobile.webp" width="100%"><img src="assets/work-gentle-walker.webp" width="50%" align="top" alt="Gentle Walker: dog shoes, Philippines. Shopify."></picture></a><a href="https://watchthissource.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-watch-this-source-mobile.webp" width="100%"><img src="assets/work-watch-this-source.webp" width="50%" align="top" alt="Watch This Source: luxury watch dealer. WordPress."></picture></a><a href="https://kinwoodcare.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-kinwood-care-mobile.webp" width="100%"><img src="assets/work-kinwood-care.webp" width="50%" align="top" alt="Kinwood Care: residential care in West Yorkshire. WordPress."></picture></a></p>
+<p><a href="https://stuccostucco.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-stucco-mobile.webp" width="100%"><img src="assets/work-stucco.webp" width="50%" align="top" alt="Stucco &amp; Stucco: Venetian and polished plaster. WordPress."></picture></a><a href="https://gentlewalker.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-gentle-walker-mobile.webp" width="100%"><img src="assets/work-gentle-walker.webp" width="50%" align="top" alt="Gentle Walker: everyday dog shoes. Shopify."></picture></a><a href="https://watchthissource.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-watch-this-source-mobile.webp" width="100%"><img src="assets/work-watch-this-source.webp" width="50%" align="top" alt="Watch This Source: luxury watch dealer. WordPress."></picture></a><a href="https://kinwoodcare.com/"><picture><source media="(max-width: 640px)" srcset="assets/work-kinwood-care-mobile.webp" width="100%"><img src="assets/work-kinwood-care.webp" width="50%" align="top" alt="Kinwood Care: specialist residential care. WordPress."></picture></a></p>
 
 ## What I do
 
@@ -64,11 +63,11 @@ const jeffry = {
 
 ## Experience
 
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Scaleware UK, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Scaleware, Web Developer, 2023 – 2026; Lilo Active, Web Designer, May – Jun 2026; Gentle Walker, Web Designer, Jan – Feb 2026; Seaversity, Front-End Developer, May – Jul 2025; SOFI AI, Web Developer, Dec 2024 – Mar 2025"></picture></a>
 
 ## What clients say
 
-<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/feedback-mobile.svg"><img src="assets/feedback.svg" width="100%" alt="James Czibor, Watch This Source: “Jeff has done a superb job on our website. I want to buy him a drink.” George Trower, Scaleware UK: “He has a real knack for solving tricky website issues and keeping projects running smoothly.” Jersie Carte, Gentle Walker: “He helped us set up the store and launch a site that exceeded our expectations.”"></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/feedback-mobile.svg"><img src="assets/feedback.svg" width="100%" alt="James Czibor, Watch This Source: “Jeff has done a superb job on our website. I want to buy him a drink.” George Trower, Scaleware: “He has a real knack for solving tricky website issues and keeping projects running smoothly.” Jersie Carte, Gentle Walker: “He helped us set up the store and launch a site that exceeded our expectations.”"></picture></a>
 
 ## GitHub stats
 
