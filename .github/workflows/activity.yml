@@ -23,8 +23,9 @@ jobs:
           remote="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git clone --quiet --depth 1 "$remote" repo
           node repo/scripts/activity.mjs "$PWD/dist"
-          [ -f dist/activity-wave.svg ] || exit 0
+          [ -f dist/contributions.svg ] || exit 0
           cd dist
+          cp contributions.svg activity-wave.svg; cp contributions-mobile.svg activity-wave-mobile.svg # until the page uses the new names
           git init --quiet -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
