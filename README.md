@@ -25,47 +25,47 @@ const jeffry = {
 ## Tech stack
 
 **Front end**<br>
-<img src="https://img.shields.io/badge/HTML5-1b435e?style=for-the-badge&logo=html5&logoColor=a8d6f3" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS-1b435e?style=for-the-badge&logo=css&logoColor=a8d6f3" alt="CSS">
-<img src="https://img.shields.io/badge/JavaScript-1b435e?style=for-the-badge&logo=javascript&logoColor=a8d6f3" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-1b435e?style=for-the-badge&logo=typescript&logoColor=a8d6f3" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-1b435e?style=for-the-badge&logo=react&logoColor=a8d6f3" alt="React">
-<img src="https://img.shields.io/badge/Next.js-1b435e?style=for-the-badge&logo=nextdotjs&logoColor=a8d6f3" alt="Next.js">
-<img src="https://img.shields.io/badge/Tailwind_CSS-1b435e?style=for-the-badge&logo=tailwindcss&logoColor=a8d6f3" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/GSAP-1b435e?style=for-the-badge&logo=gsap&logoColor=a8d6f3" alt="GSAP">
-<img src="https://img.shields.io/badge/Vite-1b435e?style=for-the-badge&logo=vite&logoColor=a8d6f3" alt="Vite">
+<picture><img src="https://img.shields.io/badge/HTML5-1b435e?style=for-the-badge&logo=html5&logoColor=a8d6f3" alt="HTML5"></picture>
+<picture><img src="https://img.shields.io/badge/CSS-1b435e?style=for-the-badge&logo=css&logoColor=a8d6f3" alt="CSS"></picture>
+<picture><img src="https://img.shields.io/badge/JavaScript-1b435e?style=for-the-badge&logo=javascript&logoColor=a8d6f3" alt="JavaScript"></picture>
+<picture><img src="https://img.shields.io/badge/TypeScript-1b435e?style=for-the-badge&logo=typescript&logoColor=a8d6f3" alt="TypeScript"></picture>
+<picture><img src="https://img.shields.io/badge/React-1b435e?style=for-the-badge&logo=react&logoColor=a8d6f3" alt="React"></picture>
+<picture><img src="https://img.shields.io/badge/Next.js-1b435e?style=for-the-badge&logo=nextdotjs&logoColor=a8d6f3" alt="Next.js"></picture>
+<picture><img src="https://img.shields.io/badge/Tailwind_CSS-1b435e?style=for-the-badge&logo=tailwindcss&logoColor=a8d6f3" alt="Tailwind CSS"></picture>
+<picture><img src="https://img.shields.io/badge/GSAP-1b435e?style=for-the-badge&logo=gsap&logoColor=a8d6f3" alt="GSAP"></picture>
+<picture><img src="https://img.shields.io/badge/Vite-1b435e?style=for-the-badge&logo=vite&logoColor=a8d6f3" alt="Vite"></picture>
 
 **Back end**<br>
-<img src="https://img.shields.io/badge/Node.js-1b435e?style=for-the-badge&logo=nodedotjs&logoColor=a8d6f3" alt="Node.js">
-<img src="https://img.shields.io/badge/REST_APIs-1b435e?style=for-the-badge&logo=openapiinitiative&logoColor=a8d6f3" alt="REST APIs">
-<img src="https://img.shields.io/badge/PHP-1b435e?style=for-the-badge&logo=php&logoColor=a8d6f3" alt="PHP">
-<img src="https://img.shields.io/badge/MySQL-1b435e?style=for-the-badge&logo=mysql&logoColor=a8d6f3" alt="MySQL">
+<picture><img src="https://img.shields.io/badge/Node.js-1b435e?style=for-the-badge&logo=nodedotjs&logoColor=a8d6f3" alt="Node.js"></picture>
+<picture><img src="https://img.shields.io/badge/REST_APIs-1b435e?style=for-the-badge&logo=openapiinitiative&logoColor=a8d6f3" alt="REST APIs"></picture>
+<picture><img src="https://img.shields.io/badge/PHP-1b435e?style=for-the-badge&logo=php&logoColor=a8d6f3" alt="PHP"></picture>
+<picture><img src="https://img.shields.io/badge/MySQL-1b435e?style=for-the-badge&logo=mysql&logoColor=a8d6f3" alt="MySQL"></picture>
 
 **CMS and e-commerce**<br>
-<img src="https://img.shields.io/badge/WordPress-1b435e?style=for-the-badge&logo=wordpress&logoColor=a8d6f3" alt="WordPress">
-<img src="https://img.shields.io/badge/Elementor-1b435e?style=for-the-badge&logo=elementor&logoColor=a8d6f3" alt="Elementor">
-<img src="https://img.shields.io/badge/WooCommerce-1b435e?style=for-the-badge&logo=woo&logoColor=a8d6f3" alt="WooCommerce">
-<img src="https://img.shields.io/badge/Shopify-1b435e?style=for-the-badge&logo=shopify&logoColor=a8d6f3" alt="Shopify">
-<img src="https://img.shields.io/badge/Framer-1b435e?style=for-the-badge&logo=framer&logoColor=a8d6f3" alt="Framer">
-<img src="https://img.shields.io/badge/Webflow-1b435e?style=for-the-badge&logo=webflow&logoColor=a8d6f3" alt="Webflow">
-<img src="https://img.shields.io/badge/HubSpot-1b435e?style=for-the-badge&logo=hubspot&logoColor=a8d6f3" alt="HubSpot">
+<picture><img src="https://img.shields.io/badge/WordPress-1b435e?style=for-the-badge&logo=wordpress&logoColor=a8d6f3" alt="WordPress"></picture>
+<picture><img src="https://img.shields.io/badge/Elementor-1b435e?style=for-the-badge&logo=elementor&logoColor=a8d6f3" alt="Elementor"></picture>
+<picture><img src="https://img.shields.io/badge/WooCommerce-1b435e?style=for-the-badge&logo=woo&logoColor=a8d6f3" alt="WooCommerce"></picture>
+<picture><img src="https://img.shields.io/badge/Shopify-1b435e?style=for-the-badge&logo=shopify&logoColor=a8d6f3" alt="Shopify"></picture>
+<picture><img src="https://img.shields.io/badge/Framer-1b435e?style=for-the-badge&logo=framer&logoColor=a8d6f3" alt="Framer"></picture>
+<picture><img src="https://img.shields.io/badge/Webflow-1b435e?style=for-the-badge&logo=webflow&logoColor=a8d6f3" alt="Webflow"></picture>
+<picture><img src="https://img.shields.io/badge/HubSpot-1b435e?style=for-the-badge&logo=hubspot&logoColor=a8d6f3" alt="HubSpot"></picture>
 
 **SEO and analytics**<br>
-<img src="https://img.shields.io/badge/Google_Search_Console-1b435e?style=for-the-badge&logo=googlesearchconsole&logoColor=a8d6f3" alt="Google Search Console">
-<img src="https://img.shields.io/badge/Google_Analytics-1b435e?style=for-the-badge&logo=googleanalytics&logoColor=a8d6f3" alt="Google Analytics">
-<img src="https://img.shields.io/badge/Rank_Math-1b435e?style=for-the-badge" alt="Rank Math">
-<img src="https://img.shields.io/badge/SEOPress-1b435e?style=for-the-badge" alt="SEOPress">
-<img src="https://img.shields.io/badge/JSON--LD-1b435e?style=for-the-badge&logo=json&logoColor=a8d6f3" alt="JSON-LD">
+<picture><img src="https://img.shields.io/badge/Google_Search_Console-1b435e?style=for-the-badge&logo=googlesearchconsole&logoColor=a8d6f3" alt="Google Search Console"></picture>
+<picture><img src="https://img.shields.io/badge/Google_Analytics-1b435e?style=for-the-badge&logo=googleanalytics&logoColor=a8d6f3" alt="Google Analytics"></picture>
+<picture><img src="https://img.shields.io/badge/Rank_Math-1b435e?style=for-the-badge" alt="Rank Math"></picture>
+<picture><img src="https://img.shields.io/badge/SEOPress-1b435e?style=for-the-badge" alt="SEOPress"></picture>
+<picture><img src="https://img.shields.io/badge/JSON--LD-1b435e?style=for-the-badge&logo=json&logoColor=a8d6f3" alt="JSON-LD"></picture>
 
 **Automation**<br>
-<img src="https://img.shields.io/badge/GoHighLevel-1b435e?style=for-the-badge" alt="GoHighLevel">
-<img src="https://img.shields.io/badge/OpenAI-1b435e?style=for-the-badge" alt="OpenAI">
+<picture><img src="https://img.shields.io/badge/GoHighLevel-1b435e?style=for-the-badge" alt="GoHighLevel"></picture>
+<picture><img src="https://img.shields.io/badge/OpenAI-1b435e?style=for-the-badge" alt="OpenAI"></picture>
 
 **Hosting and tools**<br>
-<img src="https://img.shields.io/badge/Vercel-1b435e?style=for-the-badge&logo=vercel&logoColor=a8d6f3" alt="Vercel">
-<img src="https://img.shields.io/badge/cPanel-1b435e?style=for-the-badge&logo=cpanel&logoColor=a8d6f3" alt="cPanel">
-<img src="https://img.shields.io/badge/Git-1b435e?style=for-the-badge&logo=git&logoColor=a8d6f3" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-1b435e?style=for-the-badge&logo=github&logoColor=a8d6f3" alt="GitHub">
+<picture><img src="https://img.shields.io/badge/Vercel-1b435e?style=for-the-badge&logo=vercel&logoColor=a8d6f3" alt="Vercel"></picture>
+<picture><img src="https://img.shields.io/badge/cPanel-1b435e?style=for-the-badge&logo=cpanel&logoColor=a8d6f3" alt="cPanel"></picture>
+<picture><img src="https://img.shields.io/badge/Git-1b435e?style=for-the-badge&logo=git&logoColor=a8d6f3" alt="Git"></picture>
+<picture><img src="https://img.shields.io/badge/GitHub-1b435e?style=for-the-badge&logo=github&logoColor=a8d6f3" alt="GitHub"></picture>
 
 ## Featured work
 
