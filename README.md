@@ -1,4 +1,4 @@
-<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/black/header-mobile.svg"><img src="assets/black/header.svg" width="100%" alt="Jeffry Charles Atlas, full-stack web developer and web designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
+<a href="https://atlas-manila.framer.website"><picture><source media="(max-width: 640px)" srcset="assets/black/title-mobile.svg"><img src="assets/black/title.svg" width="100%" alt="Jeffry Charles Atlas, full-stack web developer and web designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
 
 # Hi, I'm Jeffry Charles Atlas
 
@@ -11,7 +11,7 @@ I'm a full-stack web developer and web designer with 3+ years of experience. I b
 
 ## Tech stack
 
-<picture><source media="(max-width: 640px)" srcset="assets/black/tools-mobile.svg"><img src="assets/black/tools.svg" width="100%" alt="Tools I use: HTML5, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, GSAP, Vite, Node.js, REST APIs, PHP, MySQL, WordPress, Elementor, WooCommerce, Shopify, Framer, Webflow, HubSpot, Google Search Console, Google Analytics, Rank Math, SEOPress, JSON-LD, GoHighLevel, OpenAI, Vercel, cPanel, Git, GitHub"></picture>
+<picture><source media="(max-width: 640px)" srcset="assets/black/tech-stack-mobile.svg"><img src="assets/black/tech-stack.svg" width="100%" alt="Tools I use: HTML5, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, GSAP, Vite, Node.js, REST APIs, PHP, MySQL, WordPress, Elementor, WooCommerce, Shopify, Framer, Webflow, HubSpot, Google Search Console, Google Analytics, Rank Math, SEOPress, JSON-LD, GoHighLevel, OpenAI, Vercel, cPanel, Git, GitHub"></picture>
 
 ## Featured work
 
@@ -45,7 +45,7 @@ Web developer and web designer roles since 2023.
 
 Need a website, an online store, or SEO for the site you already have? [Tell me about your project](https://atlas-manila.framer.website/contact).
 
-<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/black/contact-mobile.svg"><img src="assets/black/contact.svg" width="100%" alt="Contact Jeffry Charles Atlas"></picture></a>
+<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/black/get-in-touch-mobile.svg"><img src="assets/black/get-in-touch.svg" width="100%" alt="Contact Jeffry Charles Atlas"></picture></a>
 
 <details>
 <summary>Text version of this page</summary>
