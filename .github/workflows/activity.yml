@@ -25,7 +25,6 @@ jobs:
           node repo/scripts/activity.mjs "$PWD/dist"
           [ -f dist/snake.svg ] || exit 0
           cd dist
-          cp snake.svg contributions.svg; cp snake-mobile.svg contributions-mobile.svg # until the page uses the new names
           git init --quiet -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
