@@ -1,4 +1,4 @@
-<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/black/banner-mobile.svg"><img src="assets/black/banner.svg" width="100%" alt="Jeffry Charles Atlas, full-stack web developer and web designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
+<a href="https://atlas-manila.framer.website/contact"><picture><source media="(max-width: 640px)" srcset="assets/black/header-mobile.svg"><img src="assets/black/header.svg" width="100%" alt="Jeffry Charles Atlas, full-stack web developer and web designer. Turning rough ideas into websites that work properly and feel finished."></picture></a>
 
 # Hi, I'm Jeffry Charles Atlas
 
