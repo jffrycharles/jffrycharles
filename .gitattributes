@@ -1,2 +1,3 @@
-# The helper script is not what this page is about, so GitHub leaves it out of the language label.
+# This repository is a page, so GitHub labels it by the page and not by its small helper script.
 scripts/** -linguist-detectable
+*.md linguist-detectable
