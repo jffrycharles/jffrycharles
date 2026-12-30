@@ -24,7 +24,6 @@ jobs:
           git clone --quiet --depth 1 "$remote" repo
           node repo/scripts/activity.mjs "$PWD/dist"
           [ -f dist/activity-sky.svg ] || exit 0
-          cp dist/activity-sky.svg dist/activity.svg && cp dist/activity-sky-mobile.svg dist/activity-mobile.svg
           cd dist
           git init --quiet -b output
           git config user.name "github-actions[bot]"
