@@ -1,4 +1,4 @@
-// Draws the contribution snake for the profile README in the Atlas.® look.
+// Draws the contribution snake for the profile README, in the sky and sea colours of the profile photo.
 // No dependencies. .github/workflows/activity.yml runs it once a day.
 //   node scripts/activity.mjs <output folder>
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -8,7 +8,8 @@ import { fileURLToPath } from "node:url";
 const LOGIN = process.env.LOGIN || "jffrycharles";
 const OUT = process.argv[2] || "dist";
 const WEEKS = 26;
-const LEVELS = ["#171717", "#333333", "#5c5c5c", "#919191", "#c9c9c9"];
+const SEA = "#10293c", LINE = "#24465f", SOFT = "#a3c3db", DIM = "#7ba3bf";
+const LEVELS = ["#1a3a50", "#2b5a7d", "#4583b6", "#7fb6e6", "#bfdff8"];
 const font = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "glyphs.json"), "utf8"));
 
 async function weeksOfActivity() {
@@ -131,9 +132,8 @@ function draw(weeks, o) {
   let snake = "";
   for (let k = length - 1; k >= 0; k--) {
     const size = o.cell * (1 - k * 0.085), inset = (o.cell - size) / 2;
-    const shade = Math.round(255 - k * 13).toString(16);
     snake += `<rect class="s" style="animation-delay:${(-(T - k * tick)).toFixed(3)}s" x="${(o.x + inset).toFixed(2)}" y="${(o.y + inset).toFixed(2)}" ` +
-      `width="${size.toFixed(2)}" height="${size.toFixed(2)}" rx="${(size * 0.3).toFixed(2)}" fill="#${shade.repeat(3)}"/>`;
+      `width="${size.toFixed(2)}" height="${size.toFixed(2)}" rx="${(size * 0.3).toFixed(2)}" fill="rgb(${255 - k * 17},${255 - k * 8},255)"/>`;
   }
   const motion = `@media(prefers-reduced-motion:no-preference){.d{animation:${T.toFixed(2)}s linear infinite}.s{animation:go ${T.toFixed(2)}s linear infinite}}` +
     `@media(prefers-reduced-motion:reduce){.s{display:none}}`;
@@ -144,25 +144,25 @@ function draw(weeks, o) {
     const first = w.find((d) => d.date.endsWith("-01"));
     if (first && c - last > 2 && c < WEEKS - 1) {
       const name = new Date(first.date + "T00:00:00Z").toLocaleString("en", { month: "short", timeZone: "UTC" });
-      months += words("medium", name, o.small, X(c), o.y - o.small * 0.8, "#666");
+      months += words("medium", name, o.small, X(c), o.y - o.small * 0.8, DIM);
       last = c;
     }
   });
 
   const label = font.label, ls = o.label / font.upem;
-  const head = `<g fill="#fff" transform="translate(${o.x} ${o.labelY}) scale(${ls.toFixed(5)})"><path d="${label.en}"/><path fill="#999" d="${label.jp}"/></g>` +
-    words("medium", "LAST 6 MONTHS", o.label, o.w - o.x, o.labelY, "#999", "end") +
-    `<rect y="${o.line}" width="${o.w}" height="1.5" fill="#262626"/>`;
+  const head = `<g fill="#fff" transform="translate(${o.x} ${o.labelY}) scale(${ls.toFixed(5)})"><path d="${label.en}"/><path fill="${SOFT}" d="${label.jp}"/></g>` +
+    words("medium", "LAST 6 MONTHS", o.label, o.w - o.x, o.labelY, SOFT, "end") +
+    `<rect y="${o.line}" width="${o.w}" height="1.5" fill="${LINE}"/>`;
   const by = o.y + 7 * o.pitch + o.big * 1.35;
   const legend = LEVELS.map((f, i) => `<rect x="${(o.w - o.x - o.small - (4 - i) * o.small * 1.25).toFixed(1)}" y="${(by - o.small).toFixed(1)}" width="${o.small}" height="${o.small}" fill="${f}"/>`).join("");
   const active = days.filter((d) => d.count).length;
   const count = `${total} contribution${total === 1 ? "" : "s"}`;
   const foot = words("semibold", count, o.big, o.x, by, "#fff") +
-    words("semibold", `${active} active days`, o.big, o.x + measure("semibold", `${count}  `, o.big), by, "#666") + legend;
+    words("semibold", `${active} active days`, o.big, o.x + measure("semibold", `${count}  `, o.big), by, DIM) + legend;
   const h = Math.round(by + o.big * 1.15);
   const title = `${total} contributions in the last 6 months`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${o.w} ${h}" width="${o.w}" height="${h}" role="img" aria-label="${title}">` +
-    `<title>${title}</title><style>${motion}${css}</style><rect width="${o.w}" height="${h}" fill="#000"/>${head}${months}${cells}${snake}${foot}</svg>\n`;
+    `<title>${title}</title><style>${motion}${css}</style><rect width="${o.w}" height="${h}" fill="${SEA}"/>${head}${months}${cells}${snake}${foot}</svg>\n`;
 }
 
 const weeks = (await weeksOfActivity()).slice(-WEEKS);
@@ -171,8 +171,8 @@ if (!weeks.flat().some((d) => d.count)) {
   process.exit(0);
 }
 mkdirSync(OUT, { recursive: true });
-writeFileSync(join(OUT, "activity.svg"), draw(weeks,
+writeFileSync(join(OUT, "activity-sky.svg"), draw(weeks,
   { w: 1200, x: 28, y: 112, pitch: 44.16, cell: 40, label: 17.5, labelY: 38, line: 58, small: 18, big: 30 }));
-writeFileSync(join(OUT, "activity-mobile.svg"), draw(weeks,
+writeFileSync(join(OUT, "activity-sky-mobile.svg"), draw(weeks,
   { w: 640, x: 24, y: 112, pitch: 22.84, cell: 20, label: 19, labelY: 40, line: 62, small: 17, big: 27 }));
-console.log("Drew activity.svg and activity-mobile.svg");
+console.log("Drew activity-sky.svg and activity-sky-mobile.svg");

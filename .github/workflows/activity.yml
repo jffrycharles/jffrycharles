@@ -2,7 +2,7 @@ name: Refresh activity graph
 
 on:
   schedule:
-    - cron: "23 20 * * *" # 4:23 am in Manila
+    - cron: "23 20 * * *" # once a day
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,7 +23,8 @@ jobs:
           remote="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git clone --quiet --depth 1 "$remote" repo
           node repo/scripts/activity.mjs "$PWD/dist"
-          [ -f dist/activity.svg ] || exit 0
+          [ -f dist/activity-sky.svg ] || exit 0
+          cp dist/activity-sky.svg dist/activity.svg && cp dist/activity-sky-mobile.svg dist/activity-mobile.svg
           cd dist
           git init --quiet -b output
           git config user.name "github-actions[bot]"
